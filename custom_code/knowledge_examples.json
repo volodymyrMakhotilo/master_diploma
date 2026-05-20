@@ -1,0 +1,28 @@
+[
+  {
+    "knowledge_title": "how_to_use_drop_down_window",
+    "knowledge_type": "INFORMATIONAL",
+    "body": {
+      "1": "Dropdown menus cannot be interacted with using regular mouse clicks on hidden options.",
+      "2": "First click the dropdown field to expand the list of available options.",
+      "3": "Analyze the screenshot to identify the currently selected option. The selected option is highlighted in blue.",
+      "4": "Use ArrowDown or ArrowUp to navigate through the options one item at a time.",
+      "5": "Press Enter to select the currently highlighted option."
+    }
+  },
+  {
+    "knowledge_title": "timeout_error_on_page_load",
+    "knowledge_type": "ERORS",
+    "body": "A timeout error occurred while waiting for the page to load after scrolling. This may indicate a need for handling long load times or optimizing page load events."
+  },
+  {
+    "knowledge_title": "search_navigation_limitations",
+    "knowledge_type": "OBSERVATIONS",
+    "body": "When searching for specific items, the desired product may not appear within the initial search results. Multiple iterations of scrolling and navigating through pages may be required, indicating potential limitations in search result visibility or relevance."
+  },
+  {
+    "knowledge_title": "timeout_error_on_navigation",
+    "knowledge_type": "ERORS",
+    "body": "A timeout error occurred while attempting to navigate to a category page. This suggests potential issues with page load times or event handling during navigation."
+  }
+]
